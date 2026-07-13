@@ -1,0 +1,17 @@
+# Datasets stay local, they are public but too big and should never mix with code
+data/
+*.csv
+*.parquet
+
+# Trained models
+*.joblib
+*.pkl
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
